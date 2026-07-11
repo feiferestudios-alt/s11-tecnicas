@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Taller 02 - Vectores</title>
+</head>
+<body>
+    <h1>Taller 02: Uso de Vectores</h1>
+
+    <div>
+        <h2>Caso 1: Simulador de Factura de Ventas</h2>
+        
+        <label>Selecciona un Producto:</label>
+        <select id="opcionProducto">
+            <option value="Leche">Leche ($1.00)</option>
+            <option value="Arroz">Arroz ($1.80)</option>
+            <option value="Aceite">Aceite ($3.50)</option>
+            <option value="Huevos">Cubeta de Huevos ($3.00)</option>
+        </select><br><br>
+
+        <label>Cantidad que deseas llevar:</label>
+        <input type="number" id="cantidadProducto" value="1"><br><br>
+
+        <button onclick="agregarProducto()">Agregar a la compra</button>
+
+        <h3>Resumen de Factura:</h3>
+        <p id="resultadoFactura">Aún no hay productos en la factura.</p>
+    </div>
+
+    <hr> <div>
+        <h2>Caso 2: Cajero Bancario Inteligente</h2>
+        
+        <label>Monto de la operación:</label>
+        <input type="number" id="montoOperacion"><br><br>
+
+        <button onclick="depositar()">Depositar</button>
+        <button onclick="retirar()">Retirar</button>
+
+        <h3>Historial y Saldo:</h3>
+        <p id="resultadoCajero">Tu saldo es $0. Aún no hay movimientos.</p>
+    </div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
